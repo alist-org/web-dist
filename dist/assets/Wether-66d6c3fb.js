@@ -1,0 +1,1 @@
+import{b as t,y as s,cK as n}from"./index-65fb37fb.js";const c=e=>{const r=t();return s(n,{get colorScheme(){return e.yes?"success":"danger"},get children(){return r(`global.${e.yes?"yes":"no"}`)}})};export{c as W};

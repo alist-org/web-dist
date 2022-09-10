@@ -1,0 +1,1 @@
+import{ff as r,y as n,bV as o,cZ as a,an as c,c_ as s}from"./index-65fb37fb.js";const u=()=>{const[e]=r();return n(s,{get loading(){return e.loading},get children(){return n(o,{get children(){var t;return(t=e())==null?void 0:t.content},get ext(){return a(c.obj.name)},toc:!0})}})};export{u as default};
