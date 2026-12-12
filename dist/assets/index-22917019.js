@@ -1,0 +1,1 @@
+import{y as t,av as r,Y as e}from"./index-130cc7fb.js";import o from"./Upload-8925684e.js";import"./index-0176aa8a.js";import"./Task-0ab4c790.js";const p=()=>t(e,{justifyContent:"center",h:"100vh",get children(){return t(r,{w:"$md",get children(){return t(o,{})}})}});export{p as default};
